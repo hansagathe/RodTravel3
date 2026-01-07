@@ -1,55 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Destinations | RodTravel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header class="header">
+    <div class="logo">RodTravel</div>
+
+    <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destination.html">Destination</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+
+    <div class="search">
+        <form>
+            <input type="text" placeholder="Search...">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</header>
+
+
+
 <section class="destinations">
     <h2>Popular Destinations</h2>
 
-    <div class="destination-cards">
+    <table class="card-table">
+        <tr>
+            <td>
+                <div class="profile-card">
+                    <img src="images/Mourouk.jpg" alt="Mourouk Beach">
+                    <div class="card-content">
+                        <h3>Mourouk Beach</h3>
+                        <p>
+                            Mourouk Beach is famous for its beautiful scenery
+                            and is one of the best places for kitesurfing.
+                        </p>
+                        <button>See More</button>
+                    </div>
+                </div>
+            </td>
 
-        <div class="card">
-            <div class="card-image">
-                <img src="images/Mourouk.jpg" alt="Mourouk Beach">
-            </div>
-            <div class="card-header">
-                <h3>Mourouk Beach</h3>
-            </div>
-            <div class="card-body">
-                <p>Mourouk beach is well known for its magnificent features and for kitesurfing.</p>
-            </div>
-        </div>
+            <td>
+                <div class="profile-card">
+                    <img src="images/ile-aux-cocos.jpg" alt="Île aux Cocos">
+                    <div class="card-content">
+                        <h3>Île aux Cocos</h3>
+                        <p>
+                            A protected island with crystal clear water
+                            and a large number of seabirds.
+                        </p>
+                        <button>See More</button>
+                    </div>
+                </div>
+            </td>
+        </tr>
 
-        <div class="card">
-            <div class="card-image">
-                <img src="images/ile-aux-chat.jpg" alt="Ile aux Chat">
-            </div>
-            <div class="card-header">
-                <h3>Ile aux Chat</h3>
-            </div>
-            <div class="card-body">
-                <p>discover a small island which helps every visitors escape from reality with its wonderful features.</p>
-            </div>
-        </div>
+        <tr>
+            <td>
+                <div class="profile-card">
+                    <img src="images/chapelle-Saint-Gabriel.jpg" alt="Saint Gabriel Church">
+                    <div class="card-content">
+                        <h3>Saint Gabriel Church</h3>
+                        <p>
+                            The largest church in Rodrigues,
+                            well known for its history and architecture.
+                        </p>
+                        <button>See More</button>
+                    </div>
+                </div>
+            </td>
 
-        <div class="card">
-            <div class="card-image">
-                <img src="images/chapelle-Saint-Gabriel.jpg" alt="Saint Gabriel Church">
-            </div>
-            <div class="card-header">
-                <h3>Saint Gabriel Church</h3>
-            </div>
-            <div class="card-body">
-                <p>The largest church in Rodrigues, attracting tourists for its rich history.</p>
-            </div>
-        </div>
-
-        <div class="card">
-            <div class="card-image">
-                <img src="images/ile-aux-cocos.jpg" alt="Île aux Cocos">
-            </div>
-            <div class="card-header">
-                <h3>Île aux Cocos</h3>
-            </div>
-            <div class="card-body">
-                <p>A small island reserve with turquoise waters and seabirds.</p>
-            </div>
-        </div>
-
-    </div>
+            <td>
+                <div class="profile-card">
+                    <img src="images/ile-aux-chat.jpg" alt="Île aux Chat">
+                    <div class="card-content">
+                        <h3>Île aux Chat</h3>
+                        <p>
+                            A peaceful island destination,
+                            perfect for relaxation and nature lovers.
+                        </p>
+                        <button>See More</button>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
 </section>
+
+
+
+<footer class="footer">
+    <p>© 2025 RodTravel. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
